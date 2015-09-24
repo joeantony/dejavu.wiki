@@ -16,15 +16,15 @@ The DB design has four documents namely User, Product, Coupon and Report.
   _id: 'Unique Product Id',   
   userId: '_id of User Document',   
   name: 'Product Name',   
-  description: 'Product Description',
+  description: 'Product Description'   
+}
 
-
-// Coupon Document
-{
-  _id: 'Unique Coupon Id',
-  userId: '_id of User Document',
-  productId: '_id of Product Document',
-  totalBudget: 'Total Budget',   
+// Coupon Document     
+{   
+  _id: 'Unique Coupon Id',   
+  userId: '_id of User Document',   
+  productId: '_id of Product Document',    
+  totalBudget: 'Total Budget',        
   coupons: [  
     {   
       code: 'Coupon Code',    
