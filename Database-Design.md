@@ -5,9 +5,9 @@ Schema:
 The DB design has four documents namely User, Product, Coupon and Report. 
 // UserDocument
 {
-  _id: 'Unique User Id',
-  name: 'User Name',
-  emailId: 'User email id'
+  _id: 'Unique User Id',  
+  name: 'User Name',  
+  emailId: 'User email id'  
 }
 
 
