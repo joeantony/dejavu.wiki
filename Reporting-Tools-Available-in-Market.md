@@ -40,7 +40,7 @@ A Java swing widget (JComponent) for precise runtime-dynamic display of tupels i
 ##### Open Reports
 OpenReports is a flexible open source web reporting solution that allows users to generate dynamic reports in a browser. OpenReports uses JasperReports, an excellent full featured open source reporting engine, and was developed using leading open source components including WebWork, Velocity, Quartz, and Hibernate.
 
-### BIRT
+##### BIRT
 BIRT is an Eclipse-based open source reporting system for web applications, especially those based on Java and J2EE. BIRT has two main components: a report designer based on Eclipse, and a runtime component that you can add to your app server. BIRT also offers a charting engine that lets you add charts to your own application.
 
 ##### Pentaho - Business Intelligence
