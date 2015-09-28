@@ -19,9 +19,10 @@ The DB design has four documents namely User, Product, Coupon and Report.
   description: 'Product Description'   
 }
 
-// Coupon Document     
+// Campaign Document     
 {   
   _id: 'Unique Coupon Id',   
+  name : 'Name of the campaign'
   userId: '_id of User Document',   
   productId: '_id of Product Document',    
   totalBudget: 'Total Budget',        
@@ -30,11 +31,11 @@ The DB design has four documents namely User, Product, Coupon and Report.
       code: 'Coupon Code',    
       value: 'Coupon Value',   
       count: 'total count',    
-      redeemedCount: 'Consumed Coupons',   
-      startDate: 'Start Date',    
-      endDate: 'End Date'   
+      redeemedCount: 'Consumed Coupons'         
     }   
-  ]   
+  ],
+  startDate: 'Start Date of the campaign',    
+  endDate: 'End Date ofthe campaign'   
 }
 
 
