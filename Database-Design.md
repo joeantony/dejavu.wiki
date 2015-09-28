@@ -22,7 +22,7 @@ The DB design has four documents namely User, Product, Coupon and Report.
 // Campaign Document     
 {   
   _id: 'Unique Coupon Id',   
-  name : 'Name of the campaign'
+  name : 'Name of the campaign',
   userId: '_id of User Document',   
   productId: '_id of Product Document',    
   totalBudget: 'Total Budget',        
