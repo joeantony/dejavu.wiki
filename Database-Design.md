@@ -42,7 +42,8 @@ The DB design has four documents namely User, Product, Coupon and Report.
 // Report Document    
 {   
   _id: 'Unique Id',     
-  couponId: '_id of Coupon Document',    
+  campaignId: '_id of Campaign Document',  
+  couponCode : 'code of the coupon',     
   soldDate: 'Date'    
 }
 
