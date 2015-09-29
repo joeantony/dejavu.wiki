@@ -39,12 +39,12 @@ The DB design has four documents namely User, Product, Coupon and Report.
 }
 
 
-// Report Document    
+// Redemptions Document    
 {   
   _id: 'Unique Id',     
   campaignId: '_id of Campaign Document',  
   couponCode : 'code of the coupon',     
-  soldDate: 'Date'    
+  redeemedDate: 'Date'    
 }
 
 
